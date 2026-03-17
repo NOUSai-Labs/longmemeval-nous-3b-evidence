@@ -1,0 +1,18 @@
+{
+  "model": "ollama/llama3.2:3b",
+  "model_type": "local",
+  "benchmark": "LongMemEval (500-item oracle set)",
+  "judge": "gpt-4o-2024-08-06",
+  "framework": "NOUSai (custom harness, non-native)",
+  "overall_score": 0.73,
+  "correct": 365,
+  "total": 500,
+  "date": "2026-03-17",
+  "categories": {
+    "unknown": {
+      "score": 0.73,
+      "correct": 365,
+      "total": 500
+    }
+  }
+}
